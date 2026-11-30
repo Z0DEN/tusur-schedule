@@ -15,383 +15,6 @@ TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:691139-20261123T0850@timetable.tusur.ru
-DTSTAMP:20261120T081143Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261123T085000
-DTEND;TZID=Asia/Tomsk:20261123T102500
-SUMMARY:СРС Физика
-LOCATION:улк 305 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Самостоятельная раб
- ота\nПреподаватель: Бурачевский Юрий Ал
- ександрович\nГруппы: гр. 735-1\nКорпус: Уче
- бно-лабораторный корпус\, ул. Красноарм
- ейская\, 146\, ауд. 305
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:СРС Физика
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:686973-20261123T1040@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261123T104000
-DTEND;TZID=Asia/Tomsk:20261123T121500
-SUMMARY:ПРАК Элективные дисциплины по физи
- ческой культуре и спорту
-DESCRIPTION:Вид занятия: Практика\nПреподават
- ель: Головчук О.О. \, Гужов Ф...\nГруппы: гр.
-  735-1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ПРАК Элективные дисциплины по фи
- зической культуре и спорту
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:689421-20261123T1315@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261123T131500
-DTEND;TZID=Asia/Tomsk:20261123T145000
-SUMMARY:ПРАК Физика
-LOCATION:улк 310 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Практика\nПреподават
- ель: Бурачевский Юрий Александрович\nГр
- уппы: гр. 735-1\nКорпус: Учебно-лабораторны
- й корпус\, ул. Красноармейская\, 146\, ауд. 3
- 10
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ПРАК Физика
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:689353-20261123T1500@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261123T150000
-DTEND;TZID=Asia/Tomsk:20261123T163500
-SUMMARY:ЛЕК Методы оптимизации
-LOCATION:улк 808 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Лекция\nПреподавател
- ь: Катаева Е.С.\nГруппы: гр. 735-1\nКорпус: Уч
- ебно-лабораторный корпус\, ул. Красноар
- мейская\, 146\, ауд. 808
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ЛЕК Методы оптимизации
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:689902-20261124T1315@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261124T131500
-DTEND;TZID=Asia/Tomsk:20261124T145000
-SUMMARY:ЛАБ Электроника и схемотехника
-LOCATION:улк 404 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Лабораторная работа\
- nПреподаватель: Мальчуков Андрей Никол
- аевич\nГруппы: гр. 735-1\nКорпус: Учебно-лаб
- ораторный корпус\, ул. Красноармейская\,
-  146\, ауд. 404
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ЛАБ Электроника и схемотехника
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:689908-20261124T1500@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261124T150000
-DTEND;TZID=Asia/Tomsk:20261124T163500
-SUMMARY:ЛАБ Электроника и схемотехника
-LOCATION:улк 404 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Лабораторная работа\
- nПреподаватель: Мальчуков Андрей Никол
- аевич\nГруппы: гр. 735-1\nКорпус: Учебно-лаб
- ораторный корпус\, ул. Красноармейская\,
-  146\, ауд. 404
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ЛАБ Электроника и схемотехника
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:691163-20261124T1645@timetable.tusur.ru
-DTSTAMP:20261120T081143Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261124T164500
-DTEND;TZID=Asia/Tomsk:20261124T182000
-SUMMARY:ПРАК Методы оптимизации
-LOCATION:улк 408 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Практика\nПреподават
- ель: Катаева Елена Сергеевна\nГруппы: гр
- . 735-1\nКорпус: Учебно-лабораторный корпу
- с\, ул. Красноармейская\, 146\, ауд. 408
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ПРАК Методы оптимизации
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:691164-20261124T1830@timetable.tusur.ru
-DTSTAMP:20261120T081143Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261124T183000
-DTEND;TZID=Asia/Tomsk:20261124T200500
-SUMMARY:КУРС Основы программирования
-LOCATION:улк 408 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Курсовая работа\nПре
- подаватель: Уразаев Дамир Раисович\nГру
- ппы: гр. 735-1\nКорпус: Учебно-лабораторный
-  корпус\, ул. Красноармейская\, 146\, ауд. 408
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:КУРС Основы программирования
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:686998-20261125T1040@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261125T104000
-DTEND;TZID=Asia/Tomsk:20261125T121500
-SUMMARY:ПРАК Элективные дисциплины по физи
- ческой культуре и спорту
-DESCRIPTION:Вид занятия: Практика\nПреподават
- ель: Головчук О.О. \, Гужов Ф...\nГруппы: гр.
-  735-1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ПРАК Элективные дисциплины по фи
- зической культуре и спорту
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:689376-20261125T1315@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261125T131500
-DTEND;TZID=Asia/Tomsk:20261125T145000
-SUMMARY:ПРАК Методы оптимизации
-LOCATION:улк 408 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Практика\nПреподават
- ель: Катаева Елена Сергеевна\nГруппы: гр
- . 735-1\nКорпус: Учебно-лабораторный корпу
- с\, ул. Красноармейская\, 146\, ауд. 408
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ПРАК Методы оптимизации
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:686999-20261125T1500@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261125T150000
-DTEND;TZID=Asia/Tomsk:20261125T163500
-SUMMARY:ПРАК Иностранный язык
-LOCATION:улк 303 \, улк 407 \, улк 500... Учебно-лабо
- раторный корпус
-DESCRIPTION:Вид занятия: Практика\nПреподават
- ель: Войцеховская Н.Ю. \, Руб...\nГруппы: гр
- . 735-1\nКорпус: Учебно-лабораторный корпу
- с\, ул. Красноармейская\, 146\, ауд. 303
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ПРАК Иностранный язык
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:689381-20261125T1645@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261125T164500
-DTEND;TZID=Asia/Tomsk:20261125T182000
-SUMMARY:ЛЕК Электроника и схемотехника
-LOCATION:улк 808 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Лекция\nПреподавател
- ь: Мальчуков А.Н.\nГруппы: гр. 735-1\nКорпус: 
- Учебно-лабораторный корпус\, ул. Красно
- армейская\, 146\, ауд. 808
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ЛЕК Электроника и схемотехника
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:691158-20261125T1830@timetable.tusur.ru
-DTSTAMP:20261120T081143Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261125T183000
-DTEND;TZID=Asia/Tomsk:20261125T200500
-SUMMARY:ЛЕК Методы оптимизации
-LOCATION:улк 808 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Лекция\nПреподавател
- ь: Катаева Е.С.\nГруппы: гр. 735-1\nКорпус: Уч
- ебно-лабораторный корпус\, ул. Красноар
- мейская\, 146\, ауд. 808
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ЛЕК Методы оптимизации
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:689391-20261126T1315@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261126T131500
-DTEND;TZID=Asia/Tomsk:20261126T145000
-SUMMARY:ЛЕК Физика
-LOCATION:улк 310 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Лекция\nПреподавател
- ь: Бурачевский Ю.А.\nГруппы: гр. 735-1\nКорпу
- с: Учебно-лабораторный корпус\, ул. Крас
- ноармейская\, 146\, ауд. 310
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ЛЕК Физика
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:687044-20261126T1500@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261126T150000
-DTEND;TZID=Asia/Tomsk:20261126T163500
-SUMMARY:ПРАК Цифровая кафедра
-DESCRIPTION:Вид занятия: Практика\nГруппы: гр. 
- 735-1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ПРАК Цифровая кафедра
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:687043-20261126T1645@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261126T164500
-DTEND;TZID=Asia/Tomsk:20261126T182000
-SUMMARY:ПРАК Основы проектной деятельности
-DESCRIPTION:Вид занятия: Практика\nГруппы: гр. 
- 735-1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ПРАК Основы проектной деятельнос
- ти
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:687045-20261126T1830@timetable.tusur.ru
-DTSTAMP:20261117T164526Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261126T183000
-DTEND;TZID=Asia/Tomsk:20261126T200500
-SUMMARY:ПРАК Цифровая кафедра
-DESCRIPTION:Вид занятия: Практика\nГруппы: гр. 
- 735-1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ПРАК Цифровая кафедра
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:691157-20261127T1315@timetable.tusur.ru
-DTSTAMP:20261120T081143Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261127T131500
-DTEND;TZID=Asia/Tomsk:20261127T145000
-SUMMARY:ЛЕК Электроника и схемотехника
-LOCATION:улк 808 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Лекция\nПреподавател
- ь: Мальчуков А.Н.\nГруппы: гр. 735-1\nКорпус: 
- Учебно-лабораторный корпус\, ул. Красно
- армейская\, 146\, ауд. 808
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ЛЕК Электроника и схемотехника
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:691162-20261128T1040@timetable.tusur.ru
-DTSTAMP:20261120T081143Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261128T104000
-DTEND;TZID=Asia/Tomsk:20261128T121500
-SUMMARY:КУРС Основы программирования
-LOCATION:улк 402 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Курсовая работа\nПре
- подаватель: Уразаев Дамир Раисович\nГру
- ппы: гр. 735-1\nКорпус: Учебно-лабораторный
-  корпус\, ул. Красноармейская\, 146\, ауд. 402
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:КУРС Основы программирования
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:690051-20261130T1040@timetable.tusur.ru
 DTSTAMP:20261117T165705Z
 SEQUENCE:0
@@ -715,6 +338,190 @@ DESCRIPTION:ЛЕК Методы оптимизации
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:686973-20261207T1040@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261207T104000
+DTEND;TZID=Asia/Tomsk:20261207T121500
+SUMMARY:ПРАК Элективные дисциплины по физи
+ ческой культуре и спорту
+DESCRIPTION:Вид занятия: Практика\nПреподават
+ ель: Головчук О.О. \, Гужов Ф...\nГруппы: гр.
+  735-1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Элективные дисциплины по фи
+ зической культуре и спорту
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:689421-20261207T1315@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261207T131500
+DTEND;TZID=Asia/Tomsk:20261207T145000
+SUMMARY:ПРАК Физика
+LOCATION:улк 310 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Практика\nПреподават
+ ель: Бурачевский Юрий Александрович\nГр
+ уппы: гр. 735-1\nКорпус: Учебно-лабораторны
+ й корпус\, ул. Красноармейская\, 146\, ауд. 3
+ 10
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Физика
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:689353-20261207T1500@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261207T150000
+DTEND;TZID=Asia/Tomsk:20261207T163500
+SUMMARY:ЛЕК Методы оптимизации
+LOCATION:улк 808 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Лекция\nПреподавател
+ ь: Катаева Е.С.\nГруппы: гр. 735-1\nКорпус: Уч
+ ебно-лабораторный корпус\, ул. Красноар
+ мейская\, 146\, ауд. 808
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ЛЕК Методы оптимизации
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:689902-20261208T1315@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261208T131500
+DTEND;TZID=Asia/Tomsk:20261208T145000
+SUMMARY:ЛАБ Электроника и схемотехника
+LOCATION:улк 404 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Лабораторная работа\
+ nПреподаватель: Мальчуков Андрей Никол
+ аевич\nГруппы: гр. 735-1\nКорпус: Учебно-лаб
+ ораторный корпус\, ул. Красноармейская\,
+  146\, ауд. 404
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ЛАБ Электроника и схемотехника
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:689908-20261208T1500@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261208T150000
+DTEND;TZID=Asia/Tomsk:20261208T163500
+SUMMARY:ЛАБ Электроника и схемотехника
+LOCATION:улк 404 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Лабораторная работа\
+ nПреподаватель: Мальчуков Андрей Никол
+ аевич\nГруппы: гр. 735-1\nКорпус: Учебно-лаб
+ ораторный корпус\, ул. Красноармейская\,
+  146\, ауд. 404
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ЛАБ Электроника и схемотехника
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:691164-20261208T1830@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261208T183000
+DTEND;TZID=Asia/Tomsk:20261208T200500
+SUMMARY:КУРС Основы программирования
+LOCATION:улк 408 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Курсовая работа\nПре
+ подаватель: Уразаев Дамир Раисович\nГру
+ ппы: гр. 735-1\nКорпус: Учебно-лабораторный
+  корпус\, ул. Красноармейская\, 146\, ауд. 408
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:КУРС Основы программирования
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:686998-20261209T1040@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261209T104000
+DTEND;TZID=Asia/Tomsk:20261209T121500
+SUMMARY:ПРАК Элективные дисциплины по физи
+ ческой культуре и спорту
+DESCRIPTION:Вид занятия: Практика\nПреподават
+ ель: Головчук О.О. \, Гужов Ф...\nГруппы: гр.
+  735-1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Элективные дисциплины по фи
+ зической культуре и спорту
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:689376-20261209T1315@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261209T131500
+DTEND;TZID=Asia/Tomsk:20261209T145000
+SUMMARY:ПРАК Методы оптимизации
+LOCATION:улк 408 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Практика\nПреподават
+ ель: Катаева Елена Сергеевна\nГруппы: гр
+ . 735-1\nКорпус: Учебно-лабораторный корпу
+ с\, ул. Красноармейская\, 146\, ауд. 408
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Методы оптимизации
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:686999-20261209T1500@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261209T150000
+DTEND;TZID=Asia/Tomsk:20261209T163500
+SUMMARY:ПРАК Иностранный язык
+LOCATION:улк 303 \, улк 407 \, улк 500... Учебно-лабо
+ раторный корпус
+DESCRIPTION:Вид занятия: Практика\nПреподават
+ ель: Войцеховская Н.Ю. \, Руб...\nГруппы: гр
+ . 735-1\nКорпус: Учебно-лабораторный корпу
+ с\, ул. Красноармейская\, 146\, ауд. 303
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Иностранный язык
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:690425-20261209T1645@timetable.tusur.ru
 DTSTAMP:20261118T081908Z
 SEQUENCE:0
@@ -752,6 +559,41 @@ BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
 DESCRIPTION:ЛЕК Методы оптимизации
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:687044-20261210T1500@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261210T150000
+DTEND;TZID=Asia/Tomsk:20261210T163500
+SUMMARY:ПРАК Цифровая кафедра
+DESCRIPTION:Вид занятия: Практика\nГруппы: гр. 
+ 735-1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Цифровая кафедра
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:687043-20261210T1645@timetable.tusur.ru
+DTSTAMP:20261130T093333Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261210T164500
+DTEND;TZID=Asia/Tomsk:20261210T182000
+SUMMARY:ПРАК Основы проектной деятельности
+DESCRIPTION:Вид занятия: Практика\nГруппы: гр. 
+ 735-1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Основы проектной деятельнос
+ ти
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
