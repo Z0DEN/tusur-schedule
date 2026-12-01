@@ -441,11 +441,11 @@ DESCRIPTION:ЛАБ Электроника и схемотехника
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:691164-20261208T1830@timetable.tusur.ru
-DTSTAMP:20261130T093333Z
+UID:692259-20261208T1645@timetable.tusur.ru
+DTSTAMP:20261201T170634Z
 SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261208T183000
-DTEND;TZID=Asia/Tomsk:20261208T200500
+DTSTART;TZID=Asia/Tomsk:20261208T164500
+DTEND;TZID=Asia/Tomsk:20261208T182000
 SUMMARY:КУРС Основы программирования
 LOCATION:улк 408 Учебно-лабораторный корпус
 DESCRIPTION:Вид занятия: Курсовая работа\nПре
@@ -458,6 +458,46 @@ BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
 DESCRIPTION:КУРС Основы программирования
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:692261-20261208T1830@timetable.tusur.ru
+DTSTAMP:20261201T170634Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261208T183000
+DTEND;TZID=Asia/Tomsk:20261208T200500
+SUMMARY:ПРАК Методы оптимизации
+LOCATION:улк 408 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Практика\nПреподават
+ ель: Катаева Елена Сергеевна\nГруппы: гр
+ . 735-1\nКорпус: Учебно-лабораторный корпу
+ с\, ул. Красноармейская\, 146\, ауд. 408
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Методы оптимизации
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:692262-20261208T2015@timetable.tusur.ru
+DTSTAMP:20261201T170634Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261208T201500
+DTEND;TZID=Asia/Tomsk:20261208T215000
+SUMMARY:ПРАК Методы оптимизации
+LOCATION:улк 408 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Практика\nПреподават
+ ель: Катаева Елена Сергеевна\nГруппы: гр
+ . 735-1\nКорпус: Учебно-лабораторный корпу
+ с\, ул. Красноармейская\, 146\, ауд. 408
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Методы оптимизации
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -522,17 +562,37 @@ DESCRIPTION:ПРАК Иностранный язык
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:690425-20261209T1645@timetable.tusur.ru
-DTSTAMP:20261118T081908Z
+UID:692249-20261209T1645@timetable.tusur.ru
+DTSTAMP:20261201T170634Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Tomsk:20261209T164500
 DTEND;TZID=Asia/Tomsk:20261209T182000
+SUMMARY:ЛЕК Методы оптимизации
+LOCATION:улк 808 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Лекция\nПреподавател
+ ь: Катаева Е.С.\nГруппы: гр. 735-1\nКорпус: Уч
+ ебно-лабораторный корпус\, ул. Красноар
+ мейская\, 146\, ауд. 808
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ЛЕК Методы оптимизации
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:692248-20261209T1830@timetable.tusur.ru
+DTSTAMP:20261201T170634Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261209T183000
+DTEND;TZID=Asia/Tomsk:20261209T200500
 SUMMARY:КУРС Основы программирования
-LOCATION:улк 407 Учебно-лабораторный корпус
+LOCATION:улк 413 Учебно-лабораторный корпус
 DESCRIPTION:Вид занятия: Курсовая работа\nПре
  подаватель: Уразаев Дамир Раисович\nГру
  ппы: гр. 735-1\nКорпус: Учебно-лабораторный
-  корпус\, ул. Красноармейская\, 146\, ауд. 407
+  корпус\, ул. Красноармейская\, 146\, ауд. 413
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -675,6 +735,26 @@ BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
 DESCRIPTION:ЛЕК Физика
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:690603-20261214T1500@timetable.tusur.ru
+DTSTAMP:20261201T170634Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261214T150000
+DTEND;TZID=Asia/Tomsk:20261214T163500
+SUMMARY:ЛЕК Методы оптимизации
+LOCATION:улк 808 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Лекция\nПреподавател
+ ь: Катаева Е.С.\nГруппы: гр. 735-1\nКорпус: Уч
+ ебно-лабораторный корпус\, ул. Красноар
+ мейская\, 146\, ауд. 808
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ЛЕК Методы оптимизации
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
