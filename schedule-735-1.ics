@@ -880,6 +880,27 @@ DESCRIPTION:ЛЕК Методы оптимизации
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:692475-20261217T1315@timetable.tusur.ru
+DTSTAMP:20261205T085231Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261217T131500
+DTEND;TZID=Asia/Tomsk:20261217T145000
+SUMMARY:ПРАК Физика
+LOCATION:улк 305 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Практика\nПреподават
+ ель: Бурачевский Юрий Александрович\nГр
+ уппы: гр. 735-1\nКорпус: Учебно-лабораторны
+ й корпус\, ул. Красноармейская\, 146\, ауд. 3
+ 05
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ПРАК Физика
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:691126-20261218T1315@timetable.tusur.ru
 DTSTAMP:20261120T081143Z
 SEQUENCE:0
