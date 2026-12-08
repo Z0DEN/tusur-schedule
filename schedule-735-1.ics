@@ -736,4 +736,24 @@ ACTION:DISPLAY
 DESCRIPTION:ЛАБ Физика
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:692658-20261223T1040@timetable.tusur.ru
+DTSTAMP:20261208T114229Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261223T104000
+DTEND;TZID=Asia/Tomsk:20261223T121500
+SUMMARY:ЗАЧ Методы оптимизации
+LOCATION:улк 408 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Зачет\nПреподаватель
+ : Катаева Елена Сергеевна\nГруппы: гр. 735-
+ 1\nКорпус: Учебно-лабораторный корпус\, у
+ л. Красноармейская\, 146\, ауд. 408
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:ЗАЧ Методы оптимизации
+END:VALARM
+END:VEVENT
 END:VCALENDAR
