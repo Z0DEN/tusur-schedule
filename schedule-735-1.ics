@@ -279,37 +279,17 @@ DESCRIPTION:КУРС Основы программирования
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:689389-20261210T1040@timetable.tusur.ru
-DTSTAMP:20261120T081143Z
-SEQUENCE:0
-DTSTART;TZID=Asia/Tomsk:20261210T104000
-DTEND;TZID=Asia/Tomsk:20261210T121500
-SUMMARY:ЛЕК Методы оптимизации
-LOCATION:улк 808 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Лекция\nПреподавател
- ь: Катаева Е.С.\nГруппы: гр. 735-1\nКорпус: Уч
- ебно-лабораторный корпус\, ул. Красноар
- мейская\, 146\, ауд. 808
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT30M
-ACTION:DISPLAY
-DESCRIPTION:ЛЕК Методы оптимизации
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:692590-20261210T1315@timetable.tusur.ru
-DTSTAMP:20261207T093325Z
-SEQUENCE:0
+DTSTAMP:20261209T122610Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Tomsk:20261210T131500
 DTEND;TZID=Asia/Tomsk:20261210T145000
 SUMMARY:ЛЕК Электроника и схемотехника
 LOCATION:улк 310 Учебно-лабораторный корпус
 DESCRIPTION:Вид занятия: Лекция\nПреподавател
- ь: Мальчуков А.Н. \, Семено...\nГруппы: гр. 73
- 5-1\nКорпус: Учебно-лабораторный корпус\, 
- ул. Красноармейская\, 146\, ауд. 310
+ ь: Мальчуков А.Н.\nГруппы: гр. 735-1\nКорпус: 
+ Учебно-лабораторный корпус\, ул. Красно
+ армейская\, 146\, ауд. 310
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -557,6 +537,26 @@ DESCRIPTION:ЛАБ Электроника и схемотехника
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:693919-20261215T1830@timetable.tusur.ru
+DTSTAMP:20261209T122610Z
+SEQUENCE:0
+DTSTART;TZID=Asia/Tomsk:20261215T183000
+DTEND;TZID=Asia/Tomsk:20261215T200500
+SUMMARY:КУРС Основы программирования
+LOCATION:улк 402 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Курсовая работа\nПре
+ подаватель: Уразаев Дамир Раисович\nГру
+ ппы: гр. 735-1\nКорпус: Учебно-лабораторный
+  корпус\, ул. Красноармейская\, 146\, ауд. 402
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:КУРС Основы программирования
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:690089-20261216T1040@timetable.tusur.ru
 DTSTAMP:20261207T093325Z
 SEQUENCE:0
@@ -617,23 +617,23 @@ DESCRIPTION:ЛЕК Методы оптимизации
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:692591-20261216T2015@timetable.tusur.ru
-DTSTAMP:20261207T093325Z
+UID:692255-20261216T2015@timetable.tusur.ru
+DTSTAMP:20261209T122610Z
 SEQUENCE:0
 DTSTART;TZID=Asia/Tomsk:20261216T201500
 DTEND;TZID=Asia/Tomsk:20261216T215000
-SUMMARY:КУРС Основы программирования
-LOCATION:улк 413 Учебно-лабораторный корпус
-DESCRIPTION:Вид занятия: Курсовая работа\nПре
- подаватель: Уразаев Дамир Раисович\nГру
- ппы: гр. 735-1\nКорпус: Учебно-лабораторный
-  корпус\, ул. Красноармейская\, 146\, ауд. 413
+SUMMARY:ЛЕК Методы оптимизации
+LOCATION:улк 808 Учебно-лабораторный корпус
+DESCRIPTION:Вид занятия: Лекция\nПреподавател
+ ь: Катаева Е.С.\nГруппы: гр. 735-1\nКорпус: Уч
+ ебно-лабораторный корпус\, ул. Красноар
+ мейская\, 146\, ауд. 808
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:КУРС Основы программирования
+DESCRIPTION:ЛЕК Методы оптимизации
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
